@@ -18,9 +18,9 @@
 
 ---
 
-## Why this app exists
+## Purpose
 
-### The problem
+### Background
 
 Most homes have a smart TV that is several years old. Many of these TVs support neither
 AirPlay nor Google Cast, so macOS *Screen Mirroring* cannot reach them. Showing a film,
@@ -30,15 +30,15 @@ The existing apps have clear limits. Most require a paid subscription or show ad
 work with only one TV brand, and screen mirroring typically lags 5 to 15 seconds behind
 the Mac.
 
-### The opportunity
+### Approach
 
 Nearly every smart TV sold in the last decade already implements **DLNA / UPnP**, an open
 standard that lets another device on the local network instruct the TV to play media from
 a given address. The capability is already in the TV; it only needs a well-built sender.
 
-### The goal
+### Objectives
 
-TV Cast was created to provide that sender for macOS, with four principles:
+TV Cast provides that sender for macOS, built around four objectives:
 
 1. **Broad compatibility.** Works with DLNA TVs from Samsung, LG, Sony, Philips, Panasonic,
    Hisense, TCL and others, as well as Chromecast and Google TV devices.
