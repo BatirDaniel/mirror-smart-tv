@@ -20,27 +20,38 @@
 
 ## Why this app exists
 
-I wanted to show things from my Mac on the TV at home: a film, a presentation, a website,
-or simply my screen. The TV is an older LG smart TV. It has no AirPlay and no Chromecast,
-and the Mac's own *Screen Mirroring* does not see it.
+### The problem
 
-The apps in the App Store that do this are mostly paid subscriptions, full of ads, slow
-(5 to 15 seconds of delay) or limited to one TV brand. Yet almost every smart TV made in the last
-ten years already speaks an open standard, **DLNA / UPnP**, that lets another device on the
-network tell it "play this video from this address".
+Most homes have a smart TV that is several years old. Many of these TVs support neither
+AirPlay nor Google Cast, so macOS *Screen Mirroring* cannot reach them. Showing a film,
+a presentation or a web page from a Mac usually means an HDMI cable or a third-party app.
 
-So TV Cast was built to:
+The existing apps have clear limits. Most require a paid subscription or show ads, many
+work with only one TV brand, and screen mirroring typically lags 5 to 15 seconds behind
+the Mac.
 
-- **work with almost any smart TV**: Samsung, LG, Sony, Philips, Panasonic, Hisense, TCL…
-  (DLNA), plus Chromecast / Google TV (Google Cast);
-- **mirror the screen in near real time**: about **1 second** of delay, measured on the TV
-  (other DLNA mirroring apps are usually 3 to 10 s);
-- **need no internet and no account**: everything stays on your local network or cable;
-- **be free, open and simple**: one window, drag a file, press *Send to TV*.
+### The opportunity
+
+Nearly every smart TV sold in the last decade already implements **DLNA / UPnP**, an open
+standard that lets another device on the local network instruct the TV to play media from
+a given address. The capability is already in the TV; it only needs a well-built sender.
+
+### The goal
+
+TV Cast was created to provide that sender for macOS, with four principles:
+
+1. **Broad compatibility.** Works with DLNA TVs from Samsung, LG, Sony, Philips, Panasonic,
+   Hisense, TCL and others, as well as Chromecast and Google TV devices.
+2. **Low latency.** Screen mirroring with about one second of delay, measured on real
+   hardware, compared with the 3 to 10 seconds typical of DLNA mirroring tools.
+3. **Privacy and independence.** No account, no cloud service and no internet connection.
+   All traffic stays on the local network or a direct cable.
+4. **Simplicity.** A single native window: choose a file, a link or the screen, then press
+   *Send to TV*.
 
 ## Features
 
-| | |
+| Feature | Description |
 |---|---|
 | 🎞 **Files** | Video, music and pictures. MP4/MKV/AVI with H.264 play as-is (with seeking); other formats (MOV/HEVC, WebM, FLAC, HEIC…) are converted on the fly. Drag & drop a file onto the window. |
 | 🌐 **Web links** | Direct links (`.mp4`, `.m3u8`) or pages with a video (YouTube, Vimeo… through `yt-dlp`). |
