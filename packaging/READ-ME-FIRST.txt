@@ -1,0 +1,46 @@
+TV CAST — send videos, web links and your Mac screen to your TV
+===============================================================
+
+REQUIREMENTS
+  • A Mac with Apple silicon (M1 or newer) and macOS 14 Sonoma or newer.
+  • A smart TV with DLNA / UPnP ("Media Renderer"): most Samsung, LG, Sony, Philips,
+    Panasonic, Hisense, TCL… TVs.
+
+INSTALL (1 minute)
+  1. Drag "TV Cast" onto the "Applications" folder.
+  2. Open TV Cast from Applications.
+  3. The first time, macOS may say the app can't be checked, because it is not from the
+     App Store. Open System Settings → Privacy & Security, scroll down and click
+     "Open Anyway" next to TV Cast. You only do this once.
+  4. Allow what TV Cast asks for:
+       • Local Network — to find the TV.
+       • Incoming connections (firewall) — so the TV can play the video from the Mac.
+       • Screen & System Audio Recording — only for mirroring the screen.
+
+CONNECT THE TV — any of these works, no internet needed:
+  • Same Wi-Fi as the Mac (the usual way).
+  • A network cable from the Mac (USB-C Ethernet adapter) to the TV's LAN port.
+  • The Mac's own Wi-Fi network (System Settings → Sharing → Internet Sharing).
+  • Not found automatically? In TV Cast: "Ways to connect" → add the TV by its IP address.
+  • Zero delay: a USB-C → HDMI cable (the TV becomes a second display; no app needed).
+
+Optional: to play web pages (YouTube, Vimeo…), install yt-dlp:  brew install yt-dlp
+
+
+TV CAST — trimite filme, linkuri și ecranul Mac-ului pe televizor (română)
+===========================================================================
+
+CERINȚE: Mac cu Apple silicon (M1 sau mai nou), macOS 14 sau mai nou; televizor smart cu DLNA.
+
+INSTALARE
+  1. Trage „TV Cast” peste dosarul „Applications”.
+  2. Deschide TV Cast din Aplicații.
+  3. Prima dată macOS poate spune că aplicația nu poate fi verificată (nu e din App Store):
+     Configurări sistem → Confidențialitate și securitate → derulează jos → „Deschide oricum”.
+  4. Permite ce cere TV Cast: Rețea locală, conexiuni de intrare (firewall) și
+     Înregistrare ecran și audio (doar pentru oglindirea ecranului).
+
+CONECTARE (fără internet): același Wi-Fi, cablu de rețea Mac ↔ TV, rețeaua Wi-Fi a Mac-ului
+(Partajare internet) sau adăugare după adresa IP. Fără întârziere: cablu USB-C → HDMI.
+
+The app speaks 17 languages and follows your Mac's language (globe button to change it).
