@@ -2,6 +2,7 @@
 name = "tvcast"
 version = "1.0.0"
 edition = "2021"
+license = "MIT"
 description = "Cast videos, web links and your Mac screen to DLNA/UPnP smart TVs and Google Cast devices"
 
 [dependencies]

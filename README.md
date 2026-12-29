@@ -188,6 +188,10 @@ packaging/build_ffmpeg.sh        # once: builds the bundled LGPL ffmpeg
   use *Whole screen*.
 - **Log file** — `~/Library/Logs/TVCast.log` (button at the bottom of the window).
 
+## License
+
+TV Cast is released under the [MIT License](LICENSE).
+
 ## Third-party software
 
 TV Cast bundles [FFmpeg](https://ffmpeg.org) 9.1, built from the official source in an LGPL
