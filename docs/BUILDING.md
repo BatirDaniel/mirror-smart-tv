@@ -1,58 +1,66 @@
-# Building TV Cast from source
+# Building from source
 
-## Tools
+This document describes how to build TV Cast and its installer from the source code.
 
-- macOS 14 or newer on Apple silicon
-- Xcode or the Command Line Tools (`xcode-select --install`) — Swift 6 and the macOS 26 SDK
-  are needed for Liquid Glass (the app still runs on macOS 14)
-- Rust: `curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh`
+## Prerequisites
 
-## Steps
+| Tool | Notes |
+|---|---|
+| macOS 14 or later on Apple silicon | Required to build and run the application. |
+| Xcode or the Command Line Tools | Install with `xcode-select --install`. Swift 6 and the macOS 26 SDK are required for Liquid Glass; the resulting application still runs on macOS 14. |
+| Rust toolchain | Install from [rustup.rs](https://rustup.rs). |
+
+## Build procedure
 
 ```bash
 git clone https://github.com/BatirDaniel/mirror-smart-tv.git
 cd mirror-smart-tv
 
-# 1. Once: build the bundled ffmpeg from the official FFmpeg 9.1 source (LGPL, ~5 minutes).
-#    It is downloaded from ffmpeg.org and checked against its SHA-256.
+# Step 1 (one-time): build the bundled FFmpeg 9.1 from the official source release.
+# The archive is downloaded from ffmpeg.org and verified against its SHA-256 checksum.
 packaging/build_ffmpeg.sh
 
-# 2. Build everything and install into /Applications.
+# Step 2: build the application and install it into /Applications.
 ./install.sh
 
-#    …or only build the files in ./dist without installing:
+# Alternatively, build the distribution files without installing:
 ./install.sh --no-install
 ```
 
-`install.sh` produces:
+## Build output
 
-| File | What it is |
+| File | Description |
 |---|---|
-| `dist/TV Cast.app` | The app |
-| `dist/TVCast-<version>.dmg` | Installer: open it and drag TV Cast to Applications |
-| `dist/TVCast-<version>.zip` | The same app as a ZIP archive |
-| `dist/SHA256SUMS.txt` | Checksums of the DMG and the ZIP |
+| `dist/TV Cast.app` | Application bundle |
+| `dist/TVCast-<version>.dmg` | Disk image installer |
+| `dist/TVCast-<version>.zip` | ZIP archive of the application |
+| `dist/SHA256SUMS.txt` | SHA-256 checksums of the DMG and ZIP files |
 
-## Keeping permissions between builds
+## Code signing and permissions
 
-An ad-hoc signed app looks like a new app to macOS after every build, so Screen Recording
-and firewall permissions must be given again. Create a local signing certificate once:
+By default the application is signed ad hoc. macOS treats each ad hoc build as a different
+application, so Screen Recording and firewall permissions must be granted again after every
+build. To keep permissions across builds, create a local signing certificate once:
 
 ```bash
 packaging/make_signing_cert.sh
 ```
 
-`install.sh` then signs with it and the permissions stay.
+`install.sh` detects the certificate and uses it automatically.
 
-## Running parts separately
+Distribution to other users without the Gatekeeper warning requires signing with an Apple
+Developer ID certificate and notarization by Apple.
+
+## Building individual components
 
 ```bash
-cargo build --release                 # engine → target/release/tvcast
-packaging/capture/build.sh            # capture helper → target/tvcast-capture
-packaging/ui/build.sh                 # window → target/tvcast-ui
-./target/release/tvcast discover      # use the engine from the command line
+cargo build --release                 # engine:          target/release/tvcast
+packaging/capture/build.sh            # capture helper:  target/tvcast-capture
+packaging/ui/build.sh                 # user interface:  target/tvcast-ui
+./target/release/tvcast discover      # run the engine from the command line
 ```
 
-## Testing without a Chromecast
+## Testing without a Google Cast device
 
-`packaging/fake_cast_receiver.py` simulates a Google Cast receiver on the local machine.
+`packaging/fake_cast_receiver.py` simulates a Google Cast receiver on the local machine and
+can be used to test the Google Cast integration without hardware.
