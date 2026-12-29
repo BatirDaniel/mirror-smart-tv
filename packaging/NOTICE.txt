@@ -1,0 +1,15 @@
+TV Cast — third-party software
+==============================
+
+FFmpeg 9.1 (https://ffmpeg.org)
+  The programs "ffmpeg" and "ffprobe" inside TV Cast.app/Contents/MacOS are FFmpeg 9.1,
+  built from the unmodified official source release
+  (https://ffmpeg.org/releases/ffmpeg-9.1.tar.xz,
+   SHA-256 1a4d394ae63d190a526cd052eb4415c156b5c5e2df37efab41a7de0b8fde2433)
+  in an LGPL configuration (no --enable-gpl, no --enable-nonfree, no third-party libraries).
+  Configure options: --disable-autodetect --enable-videotoolbox --enable-audiotoolbox
+  --enable-avfoundation --enable-securetransport --enable-zlib --enable-bzlib --enable-pthreads
+  --disable-ffplay --disable-doc --disable-debug --arch=arm64
+  FFmpeg is licensed under the GNU Lesser General Public License version 2.1 or later;
+  the license text is in ffmpeg-LGPL-2.1.txt next to this file. The build script is
+  packaging/build_ffmpeg.sh in the TV Cast sources. FFmpeg is a trademark of Fabrice Bellard.
