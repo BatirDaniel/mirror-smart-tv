@@ -11,15 +11,15 @@ TV Cast is three programs inside one app bundle (`TV Cast.app/Contents/MacOS/`):
 
 ## 1. Finding TVs (`src/dlna.rs`, `src/cast.rs`)
 
-- **DLNA / UPnP** — an SSDP `M-SEARCH` is multicast to `239.255.255.250:1900` on every network
+- **DLNA / UPnP**: an SSDP `M-SEARCH` is multicast to `239.255.255.250:1900` on every network
   interface (including link-local `169.254.x.x`, used by a direct cable). TVs answer with the
   URL of their device description; TV Cast reads it and keeps devices that have an
   `AVTransport` service (a "media renderer").
 - Old TVs answer SSDP unreliably, so the search repeats a few times and devices are cached
   by their UDN (the TV's UPnP port changes between sessions, the UDN does not).
-- **Added by IP** — unicast M-SEARCH to the TV's address, then a short port scan for its UPnP
-  web server (LG picks a random port in 1024–2048), then well-known description URLs.
-- **Google Cast** — mDNS browse for `_googlecast._tcp`.
+- **Added by IP**: unicast M-SEARCH to the TV's address, then a short port scan for its UPnP
+  web server (LG picks a random port between 1024 and 2048), then well-known description URLs.
+- **Google Cast**: mDNS browse for `_googlecast._tcp`.
 
 ## 2. Controlling the TV
 

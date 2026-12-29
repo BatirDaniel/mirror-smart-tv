@@ -3,8 +3,8 @@
 ## Tools
 
 - macOS 14 or newer on Apple silicon
-- Xcode or the Command Line Tools (`xcode-select --install`) — Swift 6 and the macOS 26 SDK
-  are needed for Liquid Glass (the app still runs on macOS 14)
+- Xcode or the Command Line Tools (`xcode-select --install`). Swift 6 and the macOS 26 SDK
+  are needed for Liquid Glass (the app still runs on macOS 14).
 - Rust: `curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh`
 
 ## Steps

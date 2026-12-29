@@ -2,11 +2,11 @@
   <img src="docs/images/icon.png" width="128" alt="TV Cast icon">
 </p>
 
-<h1 align="center">TV Cast — Mirror Smart TV</h1>
+<h1 align="center">TV Cast: Mirror Smart TV</h1>
 
 <p align="center">
   Send videos, music, pictures, web links and your Mac screen to almost any smart TV.<br>
-  Native macOS app · ~1 second delay · no internet needed · 17 languages
+  A native macOS app with about 1 second of delay, no internet needed, in 17 languages
 </p>
 
 <p align="center">
@@ -25,18 +25,18 @@ or simply my screen. The TV is an older LG smart TV. It has no AirPlay and no Ch
 and the Mac's own *Screen Mirroring* does not see it.
 
 The apps in the App Store that do this are mostly paid subscriptions, full of ads, slow
-(5–15 seconds of delay) or limited to one TV brand. Yet almost every smart TV made in the last
+(5 to 15 seconds of delay) or limited to one TV brand. Yet almost every smart TV made in the last
 ten years already speaks an open standard, **DLNA / UPnP**, that lets another device on the
 network tell it "play this video from this address".
 
 So TV Cast was built to:
 
-- **work with almost any smart TV** — Samsung, LG, Sony, Philips, Panasonic, Hisense, TCL…
+- **work with almost any smart TV**: Samsung, LG, Sony, Philips, Panasonic, Hisense, TCL…
   (DLNA), plus Chromecast / Google TV (Google Cast);
-- **mirror the screen in near real time** — about **1 second** of delay, measured on the TV
-  (other DLNA mirroring apps are usually 3–10 s);
-- **need no internet and no account** — everything stays on your local network or cable;
-- **be free, open and simple** — one window, drag a file, press *Send to TV*.
+- **mirror the screen in near real time**: about **1 second** of delay, measured on the TV
+  (other DLNA mirroring apps are usually 3 to 10 s);
+- **need no internet and no account**: everything stays on your local network or cable;
+- **be free, open and simple**: one window, drag a file, press *Send to TV*.
 
 ## Features
 
@@ -44,12 +44,12 @@ So TV Cast was built to:
 |---|---|
 | 🎞 **Files** | Video, music and pictures. MP4/MKV/AVI with H.264 play as-is (with seeking); other formats (MOV/HEVC, WebM, FLAC, HEIC…) are converted on the fly. Drag & drop a file onto the window. |
 | 🌐 **Web links** | Direct links (`.mp4`, `.m3u8`) or pages with a video (YouTube, Vimeo… through `yt-dlp`). |
-| 🖥 **Screen mirroring** | The whole screen (follows you when you swipe between desktops), only part of it (drag a rectangle on the live preview), or a single window — with the Mac's sound. |
+| 🖥 **Screen mirroring** | The whole screen (follows you when you swipe between desktops), only part of it (drag a rectangle on the live preview), or a single window, all with the Mac's sound. |
 | ⚡ **Low latency** | Hardware H.264 encoding and a stream tuned for TV players: ~1 s delay. |
 | 🔌 **Many ways to connect** | Same Wi‑Fi, a network cable Mac ↔ TV, the Mac's own Wi‑Fi hotspot, adding a TV by IP address, AirPlay TVs detection, plus tips for HDMI. |
 | 📺 **Playback control** | Pause, seek, stop and the TV's volume from the Mac. |
 | 🌍 **17 languages** | English, Română, 한국어, Italiano, Русский, Español, Français, Deutsch, Українська, Polski, 日本語, 简体中文, Português, Türkçe, Nederlands, Magyar, العربية. |
-| 🍏 **Native design** | SwiftUI with Liquid Glass on macOS 26, classic translucent materials on macOS 14–15. |
+| 🍏 **Native design** | SwiftUI with Liquid Glass on macOS 26, classic translucent materials on macOS 14 and 15. |
 
 ## Requirements
 
@@ -68,12 +68,12 @@ So TV Cast was built to:
    App Store. Open **System Settings → Privacy & Security**, scroll down and click
    **Open Anyway** next to TV Cast, then confirm.
 5. **Allow** what TV Cast asks for:
-   - **Local Network** — to find the TV.
-   - **Incoming connections** (firewall) — the TV downloads the video from your Mac.
-   - **Screen & System Audio Recording** — only needed for screen mirroring. After turning
+   - **Local Network**, to find the TV.
+   - **Incoming connections** (firewall), so the TV can download the video from your Mac.
+   - **Screen & System Audio Recording**, only needed for screen mirroring. After turning
      it on, quit TV Cast (⌘Q) and open it again.
 
-That's it — everything TV Cast needs (including ffmpeg) is inside the app.
+That's it. Everything TV Cast needs (including ffmpeg) is inside the app.
 
 > Optional: to play videos from web pages such as YouTube, install
 > [yt-dlp](https://github.com/yt-dlp/yt-dlp): `brew install yt-dlp`.
@@ -86,9 +86,9 @@ That's it — everything TV Cast needs (including ffmpeg) is inside the app.
 1. **Turn the TV on.** TV Cast finds it automatically and shows it at the top of the window.
    If you have several TVs, pick one from the list.
 2. Choose what to send:
-   - **File** — drag a video, song or picture onto the window (or click to choose one).
-   - **Link** — paste a video link.
-   - **Screen** — *Whole screen* or *One window*. On the live preview you can drag a
+   - **File**: drag a video, song or picture onto the window (or click to choose one).
+   - **Link**: paste a video link.
+   - **Screen**: *Whole screen* or *One window*. On the live preview you can drag a
      rectangle to send only that part of the screen.
 3. Press **Send to TV** / **Start mirroring**. Use the *Now on TV* card to pause, seek, stop
    or change the TV volume.
@@ -103,7 +103,7 @@ Click the **Ways to connect** button (next to the TV list):
 | **Network cable** | Connect the TV's LAN port to the Mac (USB‑C Ethernet adapter) and turn on *Internet Sharing* for the Ethernet port. No router needed. |
 | **The Mac's own Wi‑Fi** | Turn on *Internet Sharing* to Wi‑Fi, then connect the TV to the Mac's network. |
 | **By IP address** | Type the address shown in the TV's network settings (helps on guest networks and hotspots). |
-| **AirPlay TVs** | Use macOS *Screen Mirroring* — TV Cast lists the AirPlay TVs it sees. |
+| **AirPlay TVs** | Use macOS *Screen Mirroring*. TV Cast lists the AirPlay TVs it sees. |
 | **HDMI cable** | Zero delay: the TV becomes a second display. |
 
 Also make sure DLNA is enabled on the TV (often called *DLNA*, *Media sharing*,
@@ -123,16 +123,16 @@ Also make sure DLNA is enabled on the TV (often called *DLNA*, *Media sharing*,
  └─────────────────────────────────────┘                   └────────────┘
 ```
 
-1. **Discovery** — SSDP multicast for DLNA TVs, mDNS (`_googlecast._tcp`) for Cast devices,
+1. **Discovery**: SSDP multicast for DLNA TVs, mDNS (`_googlecast._tcp`) for Cast devices,
    plus direct probing for TVs added by IP.
-2. **Control** — UPnP AVTransport / RenderingControl over SOAP (`SetAVTransportURI`, `Play`,
+2. **Control**: UPnP AVTransport / RenderingControl over SOAP (`SetAVTransportURI`, `Play`,
    `Seek`, `SetVolume`…), or the Cast V2 protocol for Chromecast.
-3. **Media** — a small HTTP server on the Mac. Files are served with byte-range support;
+3. **Media**: a small HTTP server on the Mac. Files are served with byte-range support;
    everything else goes through ffmpeg: MPEG‑TS (H.264 + AAC) for DLNA, HLS for Cast.
-4. **Screen** — a Swift helper uses ScreenCaptureKit for the display, an area or one window
+4. **Screen**: a Swift helper uses ScreenCaptureKit for the display, an area or one window
    and the system sound, and pipes raw frames into ffmpeg's hardware (VideoToolbox) encoder.
 
-**Why ~1 second?** Many TVs only start playing after they buffer about 2–3 MB, and they
+**Why ~1 second?** Many TVs only start playing after they buffer about 2 to 3 MB, and they
 stay that far behind. A still desktop produces very little data, so TVs waited ~11 s.
 TV Cast encodes every frame as a keyframe at ~15 Mbit/s, which fills the TV's buffer in
 under two seconds. See [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) for details.
@@ -178,15 +178,15 @@ packaging/build_ffmpeg.sh        # once: builds the bundled LGPL ffmpeg
 
 ## Troubleshooting
 
-- **"The TV got the command but could not fetch the video"** — the macOS firewall blocks
+- **"The TV got the command but could not fetch the video"**: the macOS firewall blocks
   TV Cast: *System Settings → Network → Firewall → Options → TV Cast → Allow incoming
   connections*.
-- **"Permission needed" on the Screen tab** — turn on TV Cast in *System Settings → Privacy &
+- **"Permission needed" on the Screen tab**: turn on TV Cast in *System Settings → Privacy &
   Security → Screen & System Audio Recording*, then restart the app.
-- **The TV shows "file not supported"** — turn on *Always convert*.
-- **A window can't be sent** — windows on another desktop or minimized can't be captured;
+- **The TV shows "file not supported"**: turn on *Always convert*.
+- **A window can't be sent**: windows on another desktop or minimized can't be captured;
   use *Whole screen*.
-- **Log file** — `~/Library/Logs/TVCast.log` (button at the bottom of the window).
+- **Log file**: `~/Library/Logs/TVCast.log` (button at the bottom of the window).
 
 ## License
 
