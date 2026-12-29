@@ -1,0 +1,9 @@
+# Build output
+/target/
+/dist/
+
+# ffmpeg source and build (recreated by packaging/build_ffmpeg.sh)
+/vendor/
+
+# macOS
+.DS_Store
